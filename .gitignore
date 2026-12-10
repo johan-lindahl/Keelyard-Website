@@ -3,3 +3,6 @@ test-results/
 playwright-report/
 .assets-src/
 scripts/screens/bin/
+# Local only, in the main checkout: agent worktrees and raw screenshots
+.claude/
+assets-incoming/
