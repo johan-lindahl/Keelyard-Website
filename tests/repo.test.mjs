@@ -33,6 +33,20 @@ test("every page has data-release-state and data-brew on <html>", () => {
   }
 });
 
+test("icon files exist", () => {
+  for (const f of ["favicon.ico", "assets/img/favicon-32.png", "assets/img/apple-touch-icon.png", "assets/img/icon-512.png", "assets/img/icon-1024.png"]) {
+    assert.ok(existsSync(join(root, f)), f);
+  }
+});
+
+test("every page links favicon and apple-touch-icon", () => {
+  for (const p of pages()) {
+    const s = readFileSync(p, "utf8");
+    assert.match(s, /<link rel="icon"[^>]*href="\/assets\/img\/favicon-32\.png"/, `${relative(root, p)} icon`);
+    assert.match(s, /<link rel="apple-touch-icon"[^>]*href="\/assets\/img\/apple-touch-icon\.png"/, `${relative(root, p)} touch`);
+  }
+});
+
 test("no file except README.md mentions appcast.xml", () => {
   const offenders = walk(root).filter(p => {
     const r = relative(root, p);
