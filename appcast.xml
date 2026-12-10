@@ -3,6 +3,22 @@
     <channel>
         <title>Keelyard</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Thu, 10 Dec 2026 20:09:42 +0100</pubDate>
+            <sparkle:version>1.0.1</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.0.1
+
+- If you used the session-explorer plugin for Claude Code, Keelyard now offers to bring its data over when it starts: session names, notes, folders, summaries, open projects and cleanup rules. Your existing Keelyard data is kept as it is; the import only adds. The plugin is then turned off so the two don't run side by side. Sessions that are already running keep its hooks until you restart them.
+- The menu bar icon now shows the full Keelyard mark, the same shape as the app icon.
+
+Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code installed.
+]]></description>
+            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.0.1/Keelyard-1.0.1.dmg" length="15740039" type="application/octet-stream" sparkle:edSignature="dF1rZis60cl11AsWsyV7HjW4MqXA0jhTnrZO5eJkwB0+5VOwdmLOS+rWJFD4hzlbq862i9hRUSkfThwYg3GrCg=="/>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Thu, 10 Dec 2026 18:26:12 +0100</pubDate>
             <sparkle:version>1.0.0</sparkle:version>
