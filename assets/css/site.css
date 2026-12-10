@@ -71,8 +71,9 @@ p { margin: 0; }
 .motif text { fill: var(--muted); fill-opacity: .45; stroke: none; font: 11px var(--mono); }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 
-.mark { position: relative; width: clamp(140px, 22vw, 220px); margin: 0 auto 2rem; }
-.mark img { width: 100%; filter: drop-shadow(0 30px 60px rgba(47,128,224,.35)); }
+.mark { position: relative; width: clamp(170px, 26vw, 300px); margin: 0 auto 1.5rem; }
+.mark img { width: 100%; filter: drop-shadow(0 30px 70px rgba(47,128,224,.4)); }
+.shot.scene img { border: 0; border-radius: calc(var(--radius) * 1.5); box-shadow: 0 60px 120px -40px rgba(0,0,0,.9); }
 .mark .shimmer {
   position: absolute; inset: 0;
   background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,.55) 50%, transparent 65%) no-repeat;

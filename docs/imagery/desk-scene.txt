@@ -1,0 +1,7 @@
+Create 2 variants of a photorealistic scene for a Mac app's website (Keelyard, a tool for developers running AI coding agents).
+
+Scene: a calm, premium developer desk at dusk. A modern aluminium laptop (no visible logo) open on a dark walnut or black desk, seen from slightly to the left and slightly above, about 20 degrees off front-on. A large, cool blue city-dusk window glow in the background, softly out of focus. Low warm accent light from a small desk lamp to one side, cool blue rim light (#2f80e0) on the laptop edges. A coffee cup or a notebook is fine. No people, no hands, no text anywhere, no logos, no brand marks.
+
+THE LAPTOP SCREEN MUST BE A PLAIN, UNIFORM, FLAT MID-GREY (#808080) RECTANGLE: no UI, no reflections, no glare, no content. Its four corners must be clearly visible and unobstructed (we will place a real screenshot onto it afterwards).
+
+Landscape, 16:10 or 3:2, the largest size available (ideally ~2400 px wide). Cinematic, with shallow depth of field on the background only; the laptop is sharp.

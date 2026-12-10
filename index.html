@@ -47,8 +47,12 @@
       </svg>
 
       <div class="wrap">
-        <div class="mark" style="--mark-mask: url(/assets/img/icon-512.png)">
-          <img src="/assets/img/icon-1024.png" alt="The Keelyard app icon" width="1024" height="1024" fetchpriority="high">
+        <div class="mark" style="--mark-mask: url(/assets/img/hero-mark.webp)">
+          <picture>
+            <source srcset="/assets/img/hero-mark.avif" type="image/avif">
+            <source srcset="/assets/img/hero-mark.webp" type="image/webp">
+            <img src="/assets/img/hero-mark.png" alt="The Keelyard app icon" width="640" height="640" fetchpriority="high">
+          </picture>
           <span class="shimmer" aria-hidden="true"></span>
         </div>
         <h1>Your coding agents, keeping watch.</h1>
@@ -62,8 +66,12 @@
     </section>
 
     <section id="product" class="product wrap" aria-label="The Keelyard window">
-      <figure class="shot">
-        <img src="/assets/img/placeholder/window-16x10.svg" alt="The Keelyard window, with a tree of Claude Code sessions on the left and a live terminal on the right" width="1600" height="1000">
+      <figure class="shot scene">
+        <picture>
+          <source srcset="/assets/img/scene-desk.avif" type="image/avif">
+          <source srcset="/assets/img/scene-desk.webp" type="image/webp">
+          <img src="/assets/img/scene-desk.jpg" alt="A laptop on a desk at dusk showing the Keelyard window, with a tree of Claude Code sessions on the left and a live terminal on the right" width="1536" height="1024">
+        </picture>
         <figcaption>Your sessions on the left, a live Claude Code terminal on the right.</figcaption>
       </figure>
     </section>

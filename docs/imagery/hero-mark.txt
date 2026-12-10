@@ -1,0 +1,10 @@
+Create 3 variants of a hero image for the Keelyard website (a native Mac app for running AI coding agents).
+
+The attached image is the real Keelyard app icon. Redraw it as a large, luminous, premium 3D object, the way Apple shows app icons on product pages:
+- KEEP ITS EXACT SHAPE AND PROPORTIONS: a dark navy rounded-square (macOS squircle) tile; inside it, three nested U-shaped arcs (outermost brightest, inner ones dimmer) that join a short vertical stem at the bottom centre. Do not add, remove or reshape any arc. No letters, no text, no extra symbols.
+- Material: the tile is deep navy glass with subtle depth and a fine bevelled edge; the arcs are glowing blue light tubes (from #8cc4ff at the tips to #2f80e0 at the base), softly emitting light onto the tile.
+- A gentle diagonal specular light sweep (shimmer) across the glass, and a faint soft blue glow halo around the tile.
+- Front-on, centred, straight (no perspective tilt), filling about 80% of the canvas.
+- Transparent background, square, 2048x2048 if possible (otherwise the largest square size available).
+
+Variants: 1) restrained, closest to the flat icon; 2) more glass depth and glow; 3) the arcs emitting light upward like a soft aurora.
