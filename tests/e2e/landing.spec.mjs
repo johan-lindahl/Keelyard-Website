@@ -71,6 +71,23 @@ test("every img has alt text and every .shot a caption", async ({ page }) => {
   }
 });
 
+test.describe("zoom without JavaScript", () => {
+  test.use({ javaScriptEnabled: false });
+  test("every feature screen links to its full-size image", async ({ page }) => {
+    await page.goto("/");
+    const shots = page.locator("#features .shot");
+    expect(await shots.count()).toBeGreaterThanOrEqual(7);
+    for (const shot of await shots.all()) {
+      const link = shot.locator("a.zoom");
+      await expect(link).toHaveCount(1);
+      const href = await link.getAttribute("href");
+      expect(href).toMatch(/^\/assets\/img\/.+\.(png|svg|jpg|webp)$/);
+      const res = await page.request.get(href);
+      expect(res.status()).toBe(200);
+    }
+  });
+});
+
 test("brew line is hidden while data-brew is off", async ({ page }) => {
   await page.goto("/");
   if (html.includes('data-brew="off"')) await expect(page.locator(".brew")).toBeHidden();

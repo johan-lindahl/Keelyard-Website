@@ -36,6 +36,6 @@ Once the Homebrew cask exists, flip `data-brew="off"` to `data-brew="on"` the sa
 ## Images
 
 - Optimised images live in `assets/img/`.
-- Originals (Codex output, raw screenshots) stay outside the repo, in `/Volumes/Projects/Keelyard-Website/assets-incoming/`.
+- Originals (Codex output) stay out of git, in the ignored `.assets-src/` folder. Raw app screenshots land in `/Volumes/Projects/Keelyard-Website/assets-incoming/screens/`.
 - How each image was made, including the exact Codex prompts, is in `docs/imagery.md`.
 - How the app screenshots are made is in `docs/screenshots.md`.
