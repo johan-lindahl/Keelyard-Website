@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync, readdirSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
+import { execFileSync } from "node:child_process";
 
 const root = new URL("..", import.meta.url).pathname;
 
@@ -47,8 +48,12 @@ test("every page links favicon and apple-touch-icon", () => {
   }
 });
 
+// Only files git tracks ship to the site; git-ignored scratch (.assets-src/, logs) does not count.
+const shipped = () => execFileSync("git", ["ls-files", "-co", "--exclude-standard"], { cwd: root, encoding: "utf8" })
+  .split("\n").filter(Boolean).filter(r => existsSync(join(root, r)));
+
 test("no file except README.md mentions appcast.xml", () => {
-  const offenders = walk(root).filter(p => {
+  const offenders = shipped().map(r => join(root, r)).filter(p => {
     const r = relative(root, p);
     if (r === "README.md" || r === "appcast.xml" || r.startsWith("docs/") || r.startsWith("tests/")) return false;
     if (/\.(png|jpe?g|webp|avif|ico)$/.test(r)) return false;
