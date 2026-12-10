@@ -4,7 +4,7 @@ The site shows **real Keelyard screens**, taken from an isolated demo copy of th
 
 ## What runs
 
-Everything lives in the **Keelyard** repo, because it has to stay in step with the app:
+Everything lives in the **Keelyard** repo, because it has to stay in step with the app. As of 2026-12-10, it is on the Keelyard branch `worktree-distribution` (commits 0261791..9832ec1) and not yet on `main`; check that branch out until it is merged.
 
 | Piece | Path (Keelyard repo) | Job |
 |---|---|---|
