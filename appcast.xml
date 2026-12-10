@@ -3,6 +3,23 @@
     <channel>
         <title>Keelyard</title>
         <item>
+            <title>1.1.1</title>
+            <pubDate>Thu, 10 Dec 2026 21:12:50 +0100</pubDate>
+            <sparkle:version>1.1.1</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.1.1
+
+- Clicking a session no longer makes the list jump.
+- The lines that 1.1.0 drew under every session in the list are gone.
+- The selected session is a straight, full-width bar, and the space below the last session stays plain.
+
+Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code installed.
+]]></description>
+            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.1.1/Keelyard-1.1.1.dmg" length="15748373" type="application/octet-stream" sparkle:edSignature="gMYyPKnPGYH6iT9XX7OLphz+JbJkFLCz2jRirSywWSOgG8t7DDQd8B7DANTFBaIgH470eY1IHnfCg9iRk3JpAA=="/>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Thu, 10 Dec 2026 20:49:03 +0100</pubDate>
             <sparkle:version>1.1.0</sparkle:version>
@@ -33,28 +50,6 @@ Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Cod
 Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code installed.
 ]]></description>
             <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.0.1/Keelyard-1.0.1.dmg" length="15740039" type="application/octet-stream" sparkle:edSignature="dF1rZis60cl11AsWsyV7HjW4MqXA0jhTnrZO5eJkwB0+5VOwdmLOS+rWJFD4hzlbq862i9hRUSkfThwYg3GrCg=="/>
-        </item>
-        <item>
-            <title>1.0.0</title>
-            <pubDate>Thu, 10 Dec 2026 18:26:12 +0100</pubDate>
-            <sparkle:version>1.0.0</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Keelyard is a Mac app for running and organising Claude Code sessions. It lives in the menu bar and in a window, and keeps your sessions running in the background.
-
-Keelyard 1.0.0 includes:
-
-- Claude Code sessions that run under Keelyard's own service, in the menu bar and in a window.
-- Sessions organised in a tree of projects and folders, with names, unread marks and a search over their transcripts.
-- Terminals you can take over: open a running session in the window, type in it, and take control of a session from another device.
-- Quick sessions, for a short question that you don't want to keep: they are deleted once the agent has ended.
-- Your Claude usage, shown in the window.
-- Automatic updates, with Check for Updates in the menu.
-
-Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code installed.
-]]></description>
-            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.0.0/Keelyard-1.0.0.dmg" length="15511957" type="application/octet-stream" sparkle:edSignature="n/DdLdGOOZMDFAf/pdRV+5uwQ3mN3Vn0TZDnbqsHZBE7l5XYd4Y7J1tz1mPIp58YS1CqyCK21eH/IsxQOBC+Ag=="/>
         </item>
     </channel>
 </rss>
