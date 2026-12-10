@@ -101,6 +101,7 @@ Source images too big to serve (Codex originals, raw screenshots) are kept outsi
 ### Imagery
 
 - **Who makes what.** The website session (this work) runs Codex itself (`codex exec` with its built-in imagegen skill) and does any compositing. The build starts with placeholder frames at the screens' aspect ratios (16:10 window, the menu's own shape), and the real images are swapped in as they arrive.
+- **How screens are made (Johan, 2026-12-10).** From the real app running as an isolated demo copy: a demo `keelyardd` with its own `--home`, state and tmux socket, plus a demo app bundle pointed at that socket, filled with generated demo data. The HTML mockups are not good enough. The process must be repeatable and documented in `docs/screenshots.md`, because the screens will be remade. The app-side switches (socket override, demo bundle, usage probe off) come from the distribution session; the demo data, runbook and capture are this work.
 - **Screens.** The distribution session produces @2x PNGs of the real app with invented demo data (requested 2026-12-10): 01 hero window, 02 menu bar, 03 needs input, 04 search, 05 queues, 06 stopped-session preview, 07 usage. Before use, every image is checked by eye for leaked names or paths.
 - **Codex (imagegen) produces:**
   - the hero mark: the icon redrawn large (≥2048 px, transparent) as a luminous glass-and-light object, keeping its exact shape;
