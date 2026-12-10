@@ -8,7 +8,7 @@ Everything lives in the **Keelyard** repo, because it has to stay in step with t
 
 | Piece | Path (Keelyard repo) | Job |
 |---|---|---|
-| Runbook | `scripts/demo-screenshots.sh` | Builds `KeelyardDemo.app` if missing, starts an isolated demo service, runs the three scripts below, and tears it all down on exit |
+| Runbook | `scripts/demo-screenshots.sh [out-dir]` | Builds `KeelyardDemo.app` if missing, starts an isolated demo service, runs the three scripts below, and tears it all down on exit |
 | Demo bundle | `scripts/build-dev-app.sh --demo` → `.build/KeelyardDemo.app` | Bundle id `dev.keelyard.demo`, named "Keelyard". It refuses to start without `-KeelyardSocket`, has no LaunchAgent and never registers with launchd |
 | Stand-in agent | `scripts/demo/agent.sh` | Set as the demo's `claude` program. It draws a Claude-Code-style screen, fires the real hooks and moves through its scenario's states. Summaries and usage come from the test fake agent, with canned answers |
 | Demo data | `scripts/demo/generate.sh <home> <socket> <cli>` | Invented projects (`orbit-web`, `ledger-api`, `tidepool-ios`, `infra`), 7 past sessions, 6 live ones, a shared checkout with a queue, notes and summaries |
@@ -24,31 +24,64 @@ Everything lives in the **Keelyard** repo, because it has to stay in step with t
 
 ## Steps
 
-1. In the Keelyard repo: `scripts/demo-screenshots.sh`.
-2. Follow the prompts from `capture.sh`:
-   - Use a window of about 1440×900 points and the dark appearance.
-   - For each shot, set up what it asks, then press Enter.
-3. The PNGs land in `.build/demo-screens/`, with a README of what each shows.
-4. When the script exits, everything is torn down: the app, the tmux server, the service and the folder.
+The terminal (or Claude Code session) that drives this needs macOS **Screen Recording** and **Accessibility** permission.
+
+1. In the Keelyard repo, run `scripts/demo-screenshots.sh <out-dir>` (the default is `.build/demo-screens/`). For the website, use `/Volumes/Projects/Keelyard-Website/assets-incoming/screens/`, which is outside the repo.
+2. The app opens in English (`-AppleLanguages (en)`) at 1180×720. Resize it to **1334×900 points** at (80,60):
+
+   ```bash
+   osascript -e 'tell application "System Events" to tell (first process whose unix id is PID)' \
+     -e 'set size of window 1 to {1334, 900}' -e 'set position of window 1 to {80, 60}' -e 'end tell'
+   ```
+
+3. Widen the sidebar so session names aren't cut off: drag the divider from x≈460 to x≈590 (screen points).
+4. Follow the prompts from `capture.sh`: set up each shot, then press Enter. Or drive the app yourself (below).
+5. When the script exits, everything is torn down: the app, the tmux server, the service and the folder.
+
+### Driving it from a script
+
+System Events can resize the app and bring it to the front, but its AX `click`/`select` does **not** select tree rows, so use real mouse events. The helpers live in `.assets-src/` (git-ignored); build each with `swiftc -O`:
+
+- `click.swift x y`: a real left click (CGEvent). With the window at (80,60), the tree rows are at about these points:
+  - OAuth (230,597)
+  - Rounding error (230,435)
+  - Fix flaky (230,543)
+  - Rate limit (230,333)
+- `drag.swift x1 y1 x2 y2`: press, move, release. Use it for the sidebar divider.
+- `move.swift x y`: hover without clicking.
+- `winlist.swift <pid>`: prints `id layer w h` for the demo app's windows only. Capture with `screencapture -x -o -l<id>`. The menu bar menu is the layer-101 window. It appears after you `click menu bar item 1 of menu bar 2` of the demo process.
+- `stage.sh <command> [args]`: front, size, click, key, peek, shot. It wraps the helpers above and finds the demo app's pid itself.
+
+Search runs when you press Return, and it only covers the selected session's project. Select an orbit-web session and search for "page"; that gives 2 hits.
 
 | File | Shot | Used on the site for |
 |---|---|---|
 | `01-hero.png` | main window, OAuth session working | the desk scene (`scripts/composite-scene.sh`) and a tree crop for *Every session, one tree* |
 | `02-menu.png` | menu bar menu with running sessions | *Agents that outlive the window* |
 | `03-needs-input.png` | session waiting for permission | *Know when it needs you* |
-| `04-search.png` | full-text search for "invoice" | *Find anything* |
-| `05-queues.png` | Queues pane, one holder and one waiter | *Parallel without collisions* |
+| `04-search.png` | full-text search for "page" in orbit-web | *Find anything* |
+| `05-queues.png` | waiting session selected, Queues pane with one holder and one waiter | *Parallel without collisions* |
 | `06-preview.png` | stopped session's summary, notes, last messages | *And the details* |
-| `07-usage.png` | usage footer | *And the details* |
+| `07-usage.png` | usage meter, cropped from the footer of any shot | *And the details* |
 
 ## Into the website
 
-1. **Leak check, by eye, every image.** No real project or customer names, no `/Users/<name>`, nothing but the invented data. Reject the whole batch if anything slips through.
-2. Optimise each image:
+1. **Leak-check every image by eye.** An image may contain only the invented data. Reject any image that shows:
+   - a real project or customer name;
+   - a `/Users/<name>` path;
+   - a real device name (the menu shows each session's device);
+   - a Keelyard status note such as "Following session-explorer".
+2. Crop each feature screen to the part its text is about, because a whole window is unreadable at page size. The crops used, in @2x pixels:
 
-   ```bash
-   scripts/optimize-image.sh <png> assets/img/screens/<name> 2400
-   ```
+   | Crop | Geometry | From |
+   |---|---|---|
+   | tree | `1020x1440+0+0` | 01 |
+   | needs-input | `1900x1040+0+0` | 03 |
+   | search | `1020x470+0+0` | 04 |
+   | queues | `1900x1240+0+380` | 05 |
+   | preview | `1648x820+1020+120` | 06 |
+   | usage | `370x110+2276+1690` | 06 |
 
-3. Re-run the desk-scene composite with `01-hero.png` (the command is in `docs/imagery.md`).
-4. Swap the `.shot` sources in `index.html`, then run `npm test && npm run e2e`.
+3. Optimise each crop with `scripts/optimize-image.sh <crop> assets/img/screens/<name>-crop 1900`. Keep the full window as `assets/img/screens/<name>.png`, 2400 px wide, for the zoom link.
+4. Re-run the desk-scene composite with `01-hero.png` (the command is in `docs/imagery.md`).
+5. Swap the `.shot` sources in `index.html`: the crop goes in the `<picture>` and the full PNG in `a.zoom`. Then run `npm test && npm run e2e`.
