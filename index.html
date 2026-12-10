@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" data-release-state="soon" data-brew="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keelyard: your coding agents, keeping watch</title>
+  <meta name="description" content="Keelyard keeps your coding agents running and organised: a native Mac app for Claude Code sessions, with Codex and iPhone coming.">
+  <meta name="theme-color" content="#0b111b">
+  <link rel="canonical" href="https://keelyard.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://keelyard.dev/">
+  <meta property="og:title" content="Keelyard: your coding agents, keeping watch">
+  <meta property="og:description" content="A native Mac app that keeps your Claude Code sessions running, organised and in view.">
+  <meta property="og:image" content="https://keelyard.dev/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script type="module" src="/assets/js/site.js"></script>
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="brand" href="/"><img src="/assets/img/favicon-32.png" alt="" width="28" height="28">Keelyard</a>
+    <nav aria-label="Site">
+      <a href="#features">Features</a>
+      <a href="/releases/">Release notes</a>
+      <a href="#install">Install</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="top" class="hero">
+      <svg class="motif" viewBox="0 0 1400 720" aria-hidden="true" focusable="false">
+        <g>
+          <path class="section" pathLength="1" d="M560 60 C560 330 630 380 700 380 C770 380 840 330 840 60"/>
+          <path class="section" pathLength="1" d="M480 60 C480 380 590 430 700 430 C810 430 920 380 920 60"/>
+          <path class="section" pathLength="1" d="M390 60 C390 430 545 480 700 480 C855 480 1010 430 1010 60"/>
+          <path class="section" pathLength="1" d="M290 60 C290 480 495 530 700 530 C905 530 1110 480 1110 60"/>
+          <path class="section" pathLength="1" d="M180 60 C180 530 440 580 700 580 C960 580 1220 530 1220 60"/>
+          <path class="section" pathLength="1" d="M70 60 C70 580 385 630 700 630 C1015 630 1330 580 1330 60"/>
+          <path class="section" pathLength="1" d="M-40 60 C-40 630 330 680 700 680 C1070 680 1440 630 1440 60"/>
+        </g>
+        <line class="datum" x1="0" y1="250" x2="1400" y2="250"/>
+        <line class="datum" x1="700" y1="20" x2="700" y2="712"/>
+        <text x="1290" y="244">WL</text>
+        <text x="708" y="34">CL</text>
+      </svg>
+
+      <div class="wrap">
+        <div class="mark" style="--mark-mask: url(/assets/img/icon-512.png)">
+          <img src="/assets/img/icon-1024.png" alt="The Keelyard app icon" width="1024" height="1024" fetchpriority="high">
+          <span class="shimmer" aria-hidden="true"></span>
+        </div>
+        <h1>Your coding agents, keeping watch.</h1>
+        <p class="lede">Keelyard keeps your coding agents running and organised: a native Mac app for Claude Code sessions, with Codex and iPhone coming.</p>
+        <div class="cta">
+          <a class="btn-download" href="#install" data-dmg="https://github.com/johan-lindahl/Keelyard-Website/releases/latest/download/Keelyard.dmg"><span class="when-soon">Coming soon</span><span class="when-released">Download for Mac</span><span class="shimmer" aria-hidden="true"></span></a>
+          <p class="version-line" data-version-line></p>
+          <p class="requirements">macOS 26 or later · Apple silicon · Notarized by Apple</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="product" class="product wrap" aria-label="The Keelyard window">
+      <figure class="shot">
+        <img src="/assets/img/placeholder/window-16x10.svg" alt="The Keelyard window, with a tree of Claude Code sessions on the left and a live terminal on the right" width="1600" height="1000">
+        <figcaption>Your sessions on the left, a live Claude Code terminal on the right.</figcaption>
+      </figure>
+    </section>
+
+    <section id="features" class="features wrap" aria-label="Features">
+      <article class="feature">
+        <div class="copy">
+          <h2>Every session, one tree</h2>
+          <p>Claude Code sessions from all your projects, sorted into projects, folders and named sessions. Each row shows whether it's working, idle or waiting for you, and which ones you haven't read yet.</p>
+        </div>
+        <figure class="shot">
+          <img src="/assets/img/placeholder/window-16x10.svg" alt="The session tree: projects, folders and sessions, each marked working, idle or needs input" width="1600" height="1000" loading="lazy">
+          <figcaption>Live states and unread markers on every row.</figcaption>
+        </figure>
+      </article>
+
+      <article class="feature">
+        <div class="copy">
+          <h2>Agents that outlive the window</h2>
+          <p>Your agents run in a background service, not in the window. Close it, quit Keelyard, even let it crash: every session keeps working, and the menu bar shows what's running.</p>
+        </div>
+        <figure class="shot narrow">
+          <img src="/assets/img/placeholder/menu.svg" alt="The Keelyard menu bar menu listing running sessions" width="640" height="720" loading="lazy">
+          <figcaption>Running sessions, one click away in the menu bar.</figcaption>
+        </figure>
+      </article>
+
+      <article class="feature">
+        <div class="copy">
+          <h2>Know when it needs you</h2>
+          <p>When a session stops to ask a question or wants permission, it lights up in the tree and you get a notification. No more checking terminals one by one.</p>
+        </div>
+        <figure class="shot">
+          <img src="/assets/img/placeholder/window-16x10.svg" alt="A session waiting for input, highlighted in the tree, with a notification" width="1600" height="1000" loading="lazy">
+          <figcaption>A session waiting for your answer.</figcaption>
+        </figure>
+      </article>
+
+      <article class="feature">
+        <div class="copy">
+          <h2>Find anything</h2>
+          <p>Search the full text of every transcript, and read a session's summary before you open it. The conversation from three weeks ago is a few keystrokes away.</p>
+        </div>
+        <figure class="shot">
+          <img src="/assets/img/placeholder/window-16x10.svg" alt="Full-text search results across session transcripts" width="1600" height="1000" loading="lazy">
+          <figcaption>Full-text search across your transcripts.</figcaption>
+        </figure>
+      </article>
+
+      <article class="feature">
+        <div class="copy">
+          <h2>Parallel without collisions</h2>
+          <p>Give each session its own git worktree, or let several share one checkout and take turns through a queue, so parallel agents don't trample each other's changes.</p>
+        </div>
+        <figure class="shot">
+          <img src="/assets/img/placeholder/window-16x10.svg" alt="The Queues pane, with sessions taking turns on a shared checkout" width="1600" height="1000" loading="lazy">
+          <figcaption>Sessions taking turns on one checkout.</figcaption>
+        </figure>
+      </article>
+
+      <div class="details-row">
+        <h2>And the details</h2>
+        <figure class="shot">
+          <img src="/assets/img/placeholder/window-16x10.svg" alt="A stopped session's preview with its summary, notes and last messages" width="1600" height="1000" loading="lazy">
+          <figcaption>A stopped session's summary, notes and last messages, before you resume it.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/assets/img/placeholder/window-16x10.svg" alt="Claude usage for the current five-hour and weekly windows" width="1600" height="1000" loading="lazy">
+          <figcaption>Your Claude usage, always in the footer.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="next" class="next" aria-labelledby="next-title">
+      <div class="wrap">
+        <h2 id="next-title">Coming next</h2>
+        <div class="next-grid">
+          <div class="next-item">
+            <span class="tag">Coming</span>
+            <h3>Codex support</h3>
+            <p>OpenAI's Codex in the same tree, beside your Claude Code sessions.</p>
+          </div>
+          <div class="next-item">
+            <span class="tag">Coming</span>
+            <h3>Keelyard for iPhone</h3>
+            <p>Pick up the agents running on your desk Mac from your phone.</p>
+            <span class="store-slot">Coming to the App Store</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="install" aria-labelledby="install-title">
+      <div class="wrap">
+        <h2 id="install-title">Install Keelyard</h2>
+        <div class="cta">
+          <a class="btn-download" href="#install" data-dmg="https://github.com/johan-lindahl/Keelyard-Website/releases/latest/download/Keelyard.dmg"><span class="when-soon">Coming soon</span><span class="when-released">Download for Mac</span><span class="shimmer" aria-hidden="true"></span></a>
+          <p class="version-line" data-version-line></p>
+        </div>
+        <ul>
+          <li>macOS 26 or later · Apple silicon · Notarized by Apple</li>
+          <li>Requires Claude Code</li>
+          <li>tmux is built in, so there's nothing else to install</li>
+          <li>Keelyard updates itself</li>
+        </ul>
+        <p class="brew"><code>brew install --cask keelyard</code></p>
+        <p class="follow when-soon">Not out yet. <a href="https://github.com/johan-lindahl/Keelyard-Website/releases.atom">Follow releases (RSS)</a> to hear when it is.</p>
+      </div>
+    </section>
+
+    <section id="faq" class="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <h2 id="faq-title">Questions</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Why isn't Keelyard on the Mac App Store?</summary>
+            <p>App Store apps run in Apple's sandbox, and everything they start inherits it. Your coding agents need to reach your projects, tools and shell the way they do in Terminal, so Keelyard ships outside the store: signed with a Developer ID and notarized by Apple.</p>
+          </details>
+          <details>
+            <summary>Do I need to install tmux?</summary>
+            <p>No. Keelyard brings its own tmux and runs it on a private socket, separate from any tmux you use yourself.</p>
+          </details>
+          <details>
+            <summary>Which agents does it work with?</summary>
+            <p>Claude Code today. Codex support is coming next.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Snojken AB</span>
+      <nav aria-label="Footer">
+        <a href="/releases/">Release notes</a>
+        <a href="https://github.com/johan-lindahl/Keelyard-Website/releases.atom">Releases RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

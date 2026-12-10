@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" rx="20" fill="#161d2a"/>
+  <rect width="1600" height="56" rx="20" fill="#1d2534"/>
+  <rect y="36" width="1600" height="20" fill="#1d2534"/>
+  <circle cx="36" cy="28" r="9" fill="#3a4558"/><circle cx="66" cy="28" r="9" fill="#3a4558"/><circle cx="96" cy="28" r="9" fill="#3a4558"/>
+  <rect x="0" y="56" width="420" height="944" fill="#131a26"/>
+  <g fill="#232d3e">
+    <rect x="32" y="96" width="220" height="16" rx="4"/><rect x="56" y="136" width="300" height="14" rx="4"/>
+    <rect x="56" y="172" width="260" height="14" rx="4"/><rect x="56" y="208" width="320" height="14" rx="4"/>
+    <rect x="32" y="264" width="180" height="16" rx="4"/><rect x="56" y="304" width="280" height="14" rx="4"/>
+    <rect x="56" y="340" width="240" height="14" rx="4"/>
+  </g>
+  <text x="1010" y="520" fill="#4b5a72" font-family="-apple-system, sans-serif" font-size="30" text-anchor="middle">App screen coming</text>
+</svg>
