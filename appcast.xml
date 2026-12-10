@@ -3,6 +3,22 @@
     <channel>
         <title>Keelyard</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Thu, 10 Dec 2026 20:49:03 +0100</pubDate>
+            <sparkle:version>1.1.0</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.1.0
+
+- The selected session in the list is a straight, full-width bar, without rounded corners, however wide the columns are.
+- The list no longer shows striped bands in the empty space below the last session.
+
+Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code installed.
+]]></description>
+            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.1.0/Keelyard-1.1.0.dmg" length="15741037" type="application/octet-stream" sparkle:edSignature="r6ShIMQH8fII/N2US+5qnfEp1joBUsD5hYwft2CGmKovFnD6TrMk6xKiEJ0RJU/+xqQTU07SjZmlEv+ytB+jAA=="/>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Thu, 10 Dec 2026 20:09:42 +0100</pubDate>
             <sparkle:version>1.0.1</sparkle:version>
