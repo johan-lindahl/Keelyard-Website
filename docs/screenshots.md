@@ -40,7 +40,7 @@ The terminal (or Claude Code session) that drives this needs macOS **Screen Reco
 
 ### Driving it from a script
 
-System Events can resize the app and bring it to the front, but its AX `click`/`select` does **not** select tree rows, so use real mouse events. The helpers live in `.assets-src/` (git-ignored); build each with `swiftc -O`:
+System Events can resize the app and bring it to the front, but its AX `click`/`select` does **not** select tree rows, so use real mouse events. The helpers live in `scripts/screens/`. `stage.sh` compiles the Swift ones into `scripts/screens/bin/` (git-ignored) on first use:
 
 - `click.swift x y`: a real left click (CGEvent). With the window at (80,60), the tree rows are at about these points:
   - OAuth (230,597)
@@ -50,7 +50,9 @@ System Events can resize the app and bring it to the front, but its AX `click`/`
 - `drag.swift x1 y1 x2 y2`: press, move, release. Use it for the sidebar divider.
 - `move.swift x y`: hover without clicking.
 - `winlist.swift <pid>`: prints `id layer w h` for the demo app's windows only. Capture with `screencapture -x -o -l<id>`. The menu bar menu is the layer-101 window. It appears after you `click menu bar item 1 of menu bar 2` of the demo process.
-- `stage.sh <command> [args]`: front, size, click, key, peek, shot. It wraps the helpers above and finds the demo app's pid itself.
+- `stage.sh <command> [args]`: front, size, click, drag, move, key, peek, shot, menu. It wraps the helpers above and finds the demo app's pid itself.
+
+For the menu shot, first select each of the six running sessions in the window for about a second. Sessions started by the demo's `keelyard new` belong to the CLI's own device until the window takes them, and until then the menu shows the Mac's real host name. With the window at (80,60), the running rows are at y = 255, 333, 357, 543, 597 and 675. Then run `stage.sh menu 02-menu`.
 
 Search runs when you press Return, and it only covers the selected session's project. Select an orbit-web session and search for "page"; that gives 2 hits.
 
