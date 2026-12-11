@@ -61,3 +61,9 @@ test("no file except README.md mentions appcast.xml", () => {
   });
   assert.deepEqual(offenders.map(p => relative(root, p)), []);
 });
+
+test("the site names no company: Keelyard is a personal project", () => {
+  for (const p of pages()) {
+    assert.doesNotMatch(readFileSync(p, "utf8"), /snojken/i, `${relative(root, p)} names Snojken`);
+  }
+});

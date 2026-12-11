@@ -88,7 +88,7 @@ Source images too big to serve (Codex originals, raw screenshots) are kept outsi
 4. **Coming next.** Codex support; the iPhone app ("work with the agents on your desk Mac from your phone", with App Store badge space and no link). Labelled "coming", with no dates.
 5. **Install.** The download button again, requirements (macOS 26, Claude Code), "updates itself" (Sparkle), and a Homebrew line that stays hidden until the cask exists.
 6. **FAQ.** Why it's not on the Mac App Store (sandboxing would cripple the agents it runs), whether tmux is needed (no, it's bundled), what it reads (your local Claude Code sessions; nothing leaves your Mac) *(the last answer needs Johan's or the distribution session's confirmation before it ships)*.
-7. **Footer.** © Snojken AB, a link to Release notes, and the GitHub Releases RSS (`/releases.atom`) as a "get notified" route.
+7. **Footer.** © Johan Lindahl (Keelyard is a personal project, so the site names no company; Johan, 2026-12-11), a link to Release notes, and the GitHub Releases RSS (`/releases.atom`) as a "get notified" route.
 
 ### Visual direction *(my call; Johan asked for something creative)*
 
