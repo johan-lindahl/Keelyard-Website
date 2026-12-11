@@ -4,7 +4,7 @@ The site shows **real Keelyard screens**, taken from an isolated demo copy of th
 
 ## What runs
 
-Everything lives in the **Keelyard** repo, because it has to stay in step with the app. The tracker stand-ins and the ticket sessions came in Keelyard commit 114bdb9 (on `main`). The path fixes the 1.2.1 shots needed, a131617 and 308fb06, were on the branch `worktree-distribution` on 2026-12-11; use that branch until they are on `main`.
+Everything lives in the **Keelyard** repo, because it has to stay in step with the app. The tracker stand-ins and the ticket sessions came in Keelyard commit 114bdb9 (on `main`). The path fixes the 1.2.1 shots needed (a131617, 308fb06) are on `main` too, so an up-to-date `main` checkout is all you need.
 
 | Piece | Path (Keelyard repo) | Job |
 |---|---|---|
