@@ -3,6 +3,23 @@
     <channel>
         <title>Keelyard</title>
         <item>
+            <title>1.2.1</title>
+            <pubDate>Fri, 11 Dec 2026 15:41:41 +0100</pubDate>
+            <sparkle:version>1.2.1</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.2.1
+
+- Starting a session from a ticket inside a folder now keeps the session in that folder.
+- When Keelyard won't delete something, for example a session that was active in the last minute or a worktree with uncommitted changes, it now tells you why instead of doing nothing.
+- → opens the selected project or folder in the list, and ← closes it or moves up to the row it sits in, as in Finder.
+
+Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code installed.
+]]></description>
+            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.2.1/Keelyard-1.2.1.dmg" length="16336628" type="application/octet-stream" sparkle:edSignature="+bea3DxoIeUI636D8ArNZxw4PkQkJKtrfHxAqpNB5xZqGV+XBamQYdTbwh5SmNd5loWubp0tNK2YzBcSM99GBw=="/>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Fri, 11 Dec 2026 15:13:15 +0100</pubDate>
             <sparkle:version>1.2.0</sparkle:version>
@@ -37,23 +54,6 @@ Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Cod
 Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code installed.
 ]]></description>
             <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.1.2/Keelyard-1.1.2.dmg" length="15747926" type="application/octet-stream" sparkle:edSignature="k5tpIf1pSRZ3Q7WepOBau43xCm+aCRBTXKWU1FXvgmUTQLwKNQeeDg7etS/9wH5vJ9T5gbbVu+jbV8H5z8kBAw=="/>
-        </item>
-        <item>
-            <title>1.1.1</title>
-            <pubDate>Thu, 10 Dec 2026 21:12:50 +0100</pubDate>
-            <sparkle:version>1.1.1</sparkle:version>
-            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.1.1
-
-- Clicking a session no longer makes the list jump.
-- The lines that 1.1.0 drew under every session in the list are gone.
-- The selected session is a straight, full-width bar, and the space below the last session stays plain.
-
-Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code installed.
-]]></description>
-            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.1.1/Keelyard-1.1.1.dmg" length="15748373" type="application/octet-stream" sparkle:edSignature="gMYyPKnPGYH6iT9XX7OLphz+JbJkFLCz2jRirSywWSOgG8t7DDQd8B7DANTFBaIgH470eY1IHnfCg9iRk3JpAA=="/>
         </item>
     </channel>
 </rss>
