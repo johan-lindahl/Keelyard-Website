@@ -3,6 +3,27 @@
     <channel>
         <title>Keelyard</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Fri, 11 Dec 2026 15:13:15 +0100</pubDate>
+            <sparkle:version>1.2.0</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.2.0
+
+- A project can be linked to Jira, GitHub or Azure DevOps. Keelyard uses the command-line tool you are already signed in to (`acli`, `gh` or `az`) and stores no passwords or tokens of its own.
+- Start a session from a ticket: pick it from the list, and the session is named after it and gets its own worktree. Ticket sessions show a tag in the list, and the bar links to the ticket.
+- Link a ticket to a session that is already running, and optionally tell the agent about it straight away.
+- When linking a project, the site, owner, repository, organization and project can be chosen from lists instead of typed.
+- Optional instructions tell the agent how to work with the tracker. They are off by default when the project's own files already cover it.
+- View ▸ Go to Tree (⌘L) moves the keyboard back to the list from anywhere, the terminal included. Return in the list opens the selected session: a running one's terminal takes the keyboard, a stopped one resumes.
+- New `keelyard tracker` commands in the command-line tool: status, link, unlink and search.
+
+Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code installed.
+]]></description>
+            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.2.0/Keelyard-1.2.0.dmg" length="16324928" type="application/octet-stream" sparkle:edSignature="YbwmNNM8sXb7h1Nzef6h5CK0XsJ9ePSwdmOB496jCcoGhcbTrtC5WMoGQRkOCDz8WJaRXyiPL8KzumabR4JSCQ=="/>
+        </item>
+        <item>
             <title>1.1.2</title>
             <pubDate>Fri, 11 Dec 2026 09:44:29 +0100</pubDate>
             <sparkle:version>1.1.2</sparkle:version>
@@ -33,22 +54,6 @@ Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Cod
 Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code installed.
 ]]></description>
             <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.1.1/Keelyard-1.1.1.dmg" length="15748373" type="application/octet-stream" sparkle:edSignature="gMYyPKnPGYH6iT9XX7OLphz+JbJkFLCz2jRirSywWSOgG8t7DDQd8B7DANTFBaIgH470eY1IHnfCg9iRk3JpAA=="/>
-        </item>
-        <item>
-            <title>1.1.0</title>
-            <pubDate>Thu, 10 Dec 2026 20:49:03 +0100</pubDate>
-            <sparkle:version>1.1.0</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.1.0
-
-- The selected session in the list is a straight, full-width bar, without rounded corners, however wide the columns are.
-- The list no longer shows striped bands in the empty space below the last session.
-
-Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code installed.
-]]></description>
-            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.1.0/Keelyard-1.1.0.dmg" length="15741037" type="application/octet-stream" sparkle:edSignature="r6ShIMQH8fII/N2US+5qnfEp1joBUsD5hYwft2CGmKovFnD6TrMk6xKiEJ0RJU/+xqQTU07SjZmlEv+ytB+jAA=="/>
         </item>
     </channel>
 </rss>
