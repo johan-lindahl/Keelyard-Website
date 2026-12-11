@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Keelyard: your coding agents, keeping watch</title>
-  <meta name="description" content="Keelyard keeps your coding agents running and organised: a native Mac app for Claude Code sessions, with Codex and iPhone coming.">
+  <meta name="description" content="Keelyard keeps your coding agents running and organised, and starts them from your tickets: a native Mac app for Claude Code sessions, with Codex and iPhone coming.">
   <meta name="theme-color" content="#0b111b">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
@@ -56,7 +56,7 @@
           <span class="shimmer" aria-hidden="true"></span>
         </div>
         <h1>Your coding agents, keeping watch.</h1>
-        <p class="lede">Keelyard keeps your coding agents running and organised: a native Mac app for Claude Code sessions, with Codex and iPhone coming.</p>
+        <p class="lede">Keelyard keeps your coding agents running and organised, and starts them from your tickets: a native Mac app for Claude Code sessions, with Codex and iPhone coming.</p>
         <div class="cta">
           <a class="btn-download" href="https://github.com/johan-lindahl/Keelyard-Website/releases/latest/download/Keelyard.dmg" data-dmg="https://github.com/johan-lindahl/Keelyard-Website/releases/latest/download/Keelyard.dmg"><span class="when-soon">Coming soon</span><span class="when-released">Download for Mac</span><span class="shimmer" aria-hidden="true"></span></a>
           <p class="version-line" data-version-line></p>
@@ -80,11 +80,22 @@
       <article class="feature">
         <div class="copy">
           <h2>Every session, one tree</h2>
-          <p>Claude Code sessions from all your projects, sorted into projects, folders and named sessions. Each row shows whether it's working, idle or waiting for you, and which ones you haven't read yet.</p>
+          <p>Claude Code sessions from all your projects, sorted into projects and folders that match how you work: planning, testing, user stories, or long-running agents with a standing job. Each row shows whether it's working, idle or waiting for you, and which ones you haven't read yet. You keep them for as long as you choose, and you can drive the whole tree from the keyboard.</p>
         </div>
         <figure class="shot narrow">
-          <a class="zoom" href="/assets/img/screens/01-tree.png"><picture><source srcset="/assets/img/screens/01-tree.avif" type="image/avif"><source srcset="/assets/img/screens/01-tree.webp" type="image/webp"><img src="/assets/img/screens/01-tree.png" alt="The session tree: projects, folders and sessions, each marked working, idle or needs input" width="1020" height="1440" loading="lazy"></picture></a>
+          <a class="zoom" href="/assets/img/screens/01-tree.png"><picture><source srcset="/assets/img/screens/01-tree.avif" type="image/avif"><source srcset="/assets/img/screens/01-tree.webp" type="image/webp"><img src="/assets/img/screens/01-tree.png" alt="The session tree: projects, folders and sessions, each marked working, idle or needs input" width="1200" height="1440" loading="lazy"></picture></a>
           <figcaption>Live states and unread markers on every row.</figcaption>
+        </figure>
+      </article>
+
+      <article class="feature">
+        <div class="copy">
+          <h2>Start from the ticket</h2>
+          <p>Link a project to Jira, GitHub or Azure DevOps, then pick a ticket to start a session. It's named after the ticket, gets its own worktree, and the agent is told what it's working on. You can also link a ticket to a session that's already running. Keelyard uses the command-line tool you're already signed in to, <code>acli</code>, <code>gh</code> or <code>az</code>, and stores no passwords or tokens of its own.</p>
+        </div>
+        <figure class="shot">
+          <a class="zoom" href="/assets/img/screens/08-ticket.png"><picture><source srcset="/assets/img/screens/08-ticket-crop.avif" type="image/avif"><source srcset="/assets/img/screens/08-ticket-crop.webp" type="image/webp"><img src="/assets/img/screens/08-ticket-crop.jpg" alt="Starting a session from a list of Jira tickets" width="1116" height="800" loading="lazy"></picture></a>
+          <figcaption>Pick a ticket, get a session and a worktree.</figcaption>
         </figure>
       </article>
 
@@ -94,7 +105,7 @@
           <p>Your agents run in a background service, not in the window. Close it, quit Keelyard, even let it crash: every session keeps working, and the menu bar shows what's running.</p>
         </div>
         <figure class="shot narrow">
-          <a class="zoom" href="/assets/img/screens/02-menu.png"><picture><source srcset="/assets/img/screens/02-menu.avif" type="image/avif"><source srcset="/assets/img/screens/02-menu.webp" type="image/webp"><img src="/assets/img/screens/02-menu.png" alt="The Keelyard menu bar menu listing running sessions" width="892" height="938" loading="lazy"></picture></a>
+          <a class="zoom" href="/assets/img/screens/02-menu.png"><picture><source srcset="/assets/img/screens/02-menu.avif" type="image/avif"><source srcset="/assets/img/screens/02-menu.webp" type="image/webp"><img src="/assets/img/screens/02-menu.png" alt="The Keelyard menu bar menu listing running sessions" width="1000" height="982" loading="lazy"></picture></a>
           <figcaption>Running sessions, one click away in the menu bar.</figcaption>
         </figure>
       </article>
@@ -105,7 +116,7 @@
           <p>When a session stops to ask a question or wants permission, it lights up in the tree and you get a notification. No more checking terminals one by one.</p>
         </div>
         <figure class="shot">
-          <a class="zoom" href="/assets/img/screens/03-needs-input.png"><picture><source srcset="/assets/img/screens/03-needs-input-crop.avif" type="image/avif"><source srcset="/assets/img/screens/03-needs-input-crop.webp" type="image/webp"><img src="/assets/img/screens/03-needs-input-crop.png" alt="A session waiting for input, highlighted in the tree, with a notification" width="1900" height="1040" loading="lazy"></picture></a>
+          <a class="zoom" href="/assets/img/screens/03-needs-input.png"><picture><source srcset="/assets/img/screens/03-needs-input-crop.avif" type="image/avif"><source srcset="/assets/img/screens/03-needs-input-crop.webp" type="image/webp"><img src="/assets/img/screens/03-needs-input-crop.png" alt="A session waiting for input, highlighted in the tree, with a notification" width="1900" height="1156" loading="lazy"></picture></a>
           <figcaption>A session waiting for your answer.</figcaption>
         </figure>
       </article>
@@ -116,7 +127,7 @@
           <p>Search the full text of every transcript, and read a session's summary before you open it. The conversation from three weeks ago is a few keystrokes away.</p>
         </div>
         <figure class="shot">
-          <a class="zoom" href="/assets/img/screens/04-search.png"><picture><source srcset="/assets/img/screens/04-search-crop.avif" type="image/avif"><source srcset="/assets/img/screens/04-search-crop.webp" type="image/webp"><img src="/assets/img/screens/04-search-crop.png" alt="Full-text search results across session transcripts" width="1020" height="470" loading="lazy"></picture></a>
+          <a class="zoom" href="/assets/img/screens/04-search.png"><picture><source srcset="/assets/img/screens/04-search-crop.avif" type="image/avif"><source srcset="/assets/img/screens/04-search-crop.webp" type="image/webp"><img src="/assets/img/screens/04-search-crop.png" alt="Full-text search results across session transcripts" width="1200" height="560" loading="lazy"></picture></a>
           <figcaption>Full-text search across your transcripts.</figcaption>
         </figure>
       </article>
@@ -127,7 +138,7 @@
           <p>Give each session its own git worktree, or let several share one checkout and take turns through a queue, so parallel agents don't trample each other's changes.</p>
         </div>
         <figure class="shot">
-          <a class="zoom" href="/assets/img/screens/05-queues.png"><picture><source srcset="/assets/img/screens/05-queues-crop.avif" type="image/avif"><source srcset="/assets/img/screens/05-queues-crop.webp" type="image/webp"><img src="/assets/img/screens/05-queues-crop.jpg" alt="The Queues pane, with sessions taking turns on a shared checkout" width="1900" height="1240" loading="lazy"></picture></a>
+          <a class="zoom" href="/assets/img/screens/05-queues.png"><picture><source srcset="/assets/img/screens/05-queues-crop.avif" type="image/avif"><source srcset="/assets/img/screens/05-queues-crop.webp" type="image/webp"><img src="/assets/img/screens/05-queues-crop.jpg" alt="The Queues pane, with sessions taking turns on a shared checkout" width="1900" height="950" loading="lazy"></picture></a>
           <figcaption>Sessions taking turns on one checkout.</figcaption>
         </figure>
       </article>
@@ -135,7 +146,7 @@
       <div class="details-row">
         <h2>And the details</h2>
         <figure class="shot">
-          <a class="zoom" href="/assets/img/screens/06-preview.png"><picture><source srcset="/assets/img/screens/06-preview-crop.avif" type="image/avif"><source srcset="/assets/img/screens/06-preview-crop.webp" type="image/webp"><img src="/assets/img/screens/06-preview-crop.jpg" alt="A stopped session's preview with its summary, notes and last messages" width="1648" height="820" loading="lazy"></picture></a>
+          <a class="zoom" href="/assets/img/screens/06-preview.png"><picture><source srcset="/assets/img/screens/06-preview-crop.avif" type="image/avif"><source srcset="/assets/img/screens/06-preview-crop.webp" type="image/webp"><img src="/assets/img/screens/06-preview-crop.jpg" alt="A stopped session's preview with its summary, notes and last messages" width="1468" height="820" loading="lazy"></picture></a>
           <figcaption>A stopped session's summary, notes and last messages, before you resume it.</figcaption>
         </figure>
         <figure class="shot">
@@ -197,6 +208,18 @@
           <details>
             <summary>Which agents does it work with?</summary>
             <p>Claude Code today. Codex support is coming next.</p>
+          </details>
+          <details>
+            <summary>How is this different from Remote Control or the Claude app?</summary>
+            <p>They're built for starting, watching and steering sessions, including from your phone. Keelyard is where you organise them over time. Every Claude Code session on your Mac shows up in it, including ones you started in a plain terminal. They stay there, named and filed in folders with notes and summaries, and you can search them down to the transcript text. It also lets several agents take turns on one checkout through a queue, and starts sessions from Jira, GitHub or Azure DevOps tickets. Each session is the real <code>claude</code> program in a terminal, with your own settings, hooks and plugins, and everything stays on your Mac.</p>
+          </details>
+          <details>
+            <summary>I use the session-explorer plugin. Do I lose my sessions?</summary>
+            <p>No. On first launch Keelyard offers to bring session-explorer's data over: session names, notes, folders, summaries, open projects and cleanup rules. Your existing Keelyard data is kept; the import only adds. The plugin is then turned off so the two don't run side by side.</p>
+          </details>
+          <details>
+            <summary>What do I need to run it?</summary>
+            <p>A Mac with Apple silicon running macOS 26 or later, and Claude Code installed. For tickets, the tracker's own command-line tool, signed in: <code>acli</code> for Jira, <code>gh</code> for GitHub or <code>az</code> for Azure DevOps.</p>
           </details>
         </div>
       </div>
