@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Keelyard: your coding agents, keeping watch</title>
-  <meta name="description" content="Keelyard keeps your coding agents running and organised, and starts them from your tickets: a native Mac app for Claude Code sessions, with Codex and iPhone coming.">
+  <meta name="description" content="Keelyard keeps your coding agents running and organised, and starts them from your tickets: a native Mac app for Claude Code and Codex sessions, with iPhone coming.">
   <meta name="theme-color" content="#0b111b">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://keelyard.dev/">
   <meta property="og:title" content="Keelyard: your coding agents, keeping watch">
-  <meta property="og:description" content="A native Mac app that keeps your Claude Code sessions running, organised and in view.">
+  <meta property="og:description" content="A native Mac app that keeps your Claude Code and Codex sessions running, organised and in view.">
   <meta property="og:image" content="https://keelyard.dev/assets/img/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/assets/css/site.css">
@@ -56,7 +56,7 @@
           <span class="shimmer" aria-hidden="true"></span>
         </div>
         <h1>Your coding agents, keeping watch.</h1>
-        <p class="lede">Keelyard keeps your coding agents running and organised, and starts them from your tickets: a native Mac app for Claude Code sessions, with Codex and iPhone coming.</p>
+        <p class="lede">Keelyard keeps your coding agents running and organised, and starts them from your tickets: a native Mac app for Claude Code and Codex sessions, with iPhone coming.</p>
         <div class="cta">
           <a class="btn-download" href="https://github.com/johan-lindahl/Keelyard-Website/releases/latest/download/Keelyard.dmg" data-dmg="https://github.com/johan-lindahl/Keelyard-Website/releases/latest/download/Keelyard.dmg"><span class="when-soon">Coming soon</span><span class="when-released">Download for Mac</span><span class="shimmer" aria-hidden="true"></span></a>
           <p class="version-line" data-version-line></p>
@@ -80,7 +80,7 @@
       <article class="feature">
         <div class="copy">
           <h2>Every session, one tree</h2>
-          <p>Claude Code sessions from all your projects, sorted into projects and folders that match how you work: planning, testing, user stories, or long-running agents with a standing job. Each row shows whether it's working, idle or waiting for you, and which ones you haven't read yet. You keep them for as long as you choose, and you can drive the whole tree from the keyboard.</p>
+          <p>Claude Code and Codex sessions from all your projects, side by side and each marked with its agent, sorted into projects and folders that match how you work: planning, testing, user stories, or long-running agents with a standing job. Each row shows whether it's working, idle or waiting for you, and which ones you haven't read yet. Quick sessions get their own folder at the top of each project. You keep sessions for as long as you choose, and you can drive the whole tree from the keyboard.</p>
         </div>
         <figure class="shot narrow">
           <a class="zoom" href="/assets/img/screens/01-tree.png"><picture><source srcset="/assets/img/screens/01-tree.avif" type="image/avif"><source srcset="/assets/img/screens/01-tree.webp" type="image/webp"><img src="/assets/img/screens/01-tree.png" alt="The session tree: projects, folders and sessions, each marked working, idle or needs input" width="1200" height="1440" loading="lazy"></picture></a>
@@ -151,7 +151,7 @@
         </figure>
         <figure class="shot">
           <a class="zoom" href="/assets/img/screens/07-usage.png"><picture><source srcset="/assets/img/screens/07-usage.avif" type="image/avif"><source srcset="/assets/img/screens/07-usage.webp" type="image/webp"><img src="/assets/img/screens/07-usage.png" alt="Claude usage for the current five-hour and weekly windows" width="370" height="110" loading="lazy"></picture></a>
-          <figcaption>Your Claude usage, always in the footer.</figcaption>
+          <figcaption>Your usage, always in the footer.</figcaption>
         </figure>
       </div>
     </section>
@@ -160,11 +160,6 @@
       <div class="wrap">
         <h2 id="next-title">Coming next</h2>
         <div class="next-grid">
-          <div class="next-item">
-            <span class="tag">Coming</span>
-            <h3>Codex support</h3>
-            <p>OpenAI's Codex in the same tree, beside your Claude Code sessions.</p>
-          </div>
           <div class="next-item">
             <span class="tag">Coming</span>
             <h3>Keelyard for iPhone</h3>
@@ -184,7 +179,7 @@
         </div>
         <ul>
           <li>macOS 26 or later · Apple silicon · Notarized by Apple</li>
-          <li>Requires Claude Code</li>
+          <li>Requires Claude Code or Codex</li>
           <li>tmux is built in, so there's nothing else to install</li>
           <li>Keelyard updates itself</li>
         </ul>
@@ -207,11 +202,11 @@
           </details>
           <details>
             <summary>Which agents does it work with?</summary>
-            <p>Claude Code today. Codex support is coming next.</p>
+            <p>Claude Code and OpenAI Codex. Pick the agent when you start a session, or set a default one, and each session shows which agent it runs. Codex sessions are followed live, including ones you started outside Keelyard, and can be renamed, resumed, summarised and deleted like Claude Code sessions. Add or remove agents in Settings ▸ Agents.</p>
           </details>
           <details>
             <summary>How is this different from Remote Control or the Claude app?</summary>
-            <p>They're built for starting, watching and steering sessions, including from your phone. Keelyard is where you organise them over time. Every Claude Code session on your Mac shows up in it, including ones you started in a plain terminal. They stay there, named and filed in folders with notes and summaries, and you can search them down to the transcript text. It also lets several agents take turns on one checkout through a queue, and starts sessions from Jira, GitHub or Azure DevOps tickets. Each session is the real <code>claude</code> program in a terminal, with your own settings, hooks and plugins, and everything stays on your Mac.</p>
+            <p>They're built for starting, watching and steering sessions, including from your phone. Keelyard is where you organise them over time. Every Claude Code and Codex session on your Mac shows up in it, including ones you started in a plain terminal. They stay there, named and filed in folders with notes and summaries, and you can search them down to the transcript text. It also lets several agents take turns on one checkout through a queue, and starts sessions from Jira, GitHub or Azure DevOps tickets. Each session is the real <code>claude</code> or <code>codex</code> program in a terminal, with your own settings, hooks and plugins, and everything stays on your Mac.</p>
           </details>
           <details>
             <summary>I use the session-explorer plugin. Do I lose my sessions?</summary>
@@ -219,7 +214,7 @@
           </details>
           <details>
             <summary>What do I need to run it?</summary>
-            <p>A Mac with Apple silicon running macOS 26 or later, and Claude Code installed. For tickets, the tracker's own command-line tool, signed in: <code>acli</code> for Jira, <code>gh</code> for GitHub or <code>az</code> for Azure DevOps.</p>
+            <p>A Mac with Apple silicon running macOS 26 or later, and Claude Code or Codex installed. For tickets, the tracker's own command-line tool, signed in: <code>acli</code> for Jira, <code>gh</code> for GitHub or <code>az</code> for Azure DevOps.</p>
           </details>
         </div>
       </div>
