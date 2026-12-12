@@ -144,13 +144,6 @@ html[data-brew="off"] .brew { display: none; }
 .details-row { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
 .details-row h2 { grid-column: 1 / -1; }
 
-/* ---------- coming next ---------- */
-.next { padding-block: clamp(4rem, 10vw, 7rem); border-top: 1px solid var(--line); }
-.next-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; }
-.next-item { background: var(--bg-1); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.75rem; }
-.next-item .tag { display: inline-block; font-size: var(--step--1); color: var(--accent-0); border: 1px solid rgba(140,196,255,.35); border-radius: 999px; padding: 0.1rem 0.65rem; margin-bottom: 1rem; }
-.next-item p { margin-top: 0.75rem; color: var(--muted); }
-.store-slot { margin-top: 1.25rem; display: inline-flex; align-items: center; min-height: 40px; padding: 0 1rem; border: 1px dashed var(--line); border-radius: 10px; color: var(--muted); font-size: var(--step--1); }
 
 /* ---------- install ---------- */
 .install { padding-block: clamp(4rem, 10vw, 7rem); border-top: 1px solid var(--line); text-align: center; }
@@ -191,7 +184,7 @@ html[data-brew="off"] .brew { display: none; }
 
 /* ---------- small screens ---------- */
 @media (max-width: 820px) {
-  .feature, .details-row, .next-grid { grid-template-columns: minmax(0, 1fr); }
+  .feature, .details-row { grid-template-columns: minmax(0, 1fr); }
   .site-header nav { gap: 1rem; }
 }
 

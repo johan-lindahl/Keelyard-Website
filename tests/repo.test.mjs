@@ -67,3 +67,9 @@ test("the site names no company: Keelyard is a personal project", () => {
     assert.doesNotMatch(readFileSync(p, "utf8"), /snojken/i, `${relative(root, p)} names Snojken`);
   }
 });
+
+test("the site doesn't advertise an iPhone app before work on it starts", () => {
+  for (const p of pages()) {
+    assert.doesNotMatch(readFileSync(p, "utf8"), /iphone/i, `${relative(root, p)} mentions iPhone`);
+  }
+});

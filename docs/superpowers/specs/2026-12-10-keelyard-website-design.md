@@ -41,7 +41,7 @@ Success: someone who lands cold understands the product, trusts it enough to dow
 - `/appcast.xml` at the site root is owned and committed by the release flow. The site creates no file at that path and adds no build step or redirect touching it. `.nojekyll` at the root.
 - Release notes: the GitHub Release body (markdown).
 - Requirements to state: macOS 26, Claude Code installed. tmux is bundled.
-- Coming, not claimed: the Codex adapter, the iPhone app (App Store badge space, no link), and the Homebrew cask (shown only once it exists).
+- Coming, not claimed: the Homebrew cask (shown only once it exists). Codex shipped in 1.3.0; the iPhone app is not mentioned at all until work on it starts (Johan, 2026-12-12).
 - The repo root is served as-is, so anything committed here is public, including this document *(my call: acceptable; nothing in it is secret)*.
 
 ## Approaches
@@ -85,7 +85,7 @@ Source images too big to serve (Codex originals, raw screenshots) are kept outsi
    - *Find anything*: 04.
    - *Parallel without collisions*: 05.
    - 06 (preview) and 07 (usage) go in a small "And the details" row of two under the sections.
-4. **Coming next.** Codex support; the iPhone app ("work with the agents on your desk Mac from your phone", with App Store badge space and no link). Labelled "coming", with no dates.
+4. **Coming next.** Removed (Johan, 2026-12-12). Codex shipped in 1.3.0, and the iPhone app is not advertised until work on it starts. A test fails if any page mentions the iPhone.
 5. **Install.** The download button again, requirements (macOS 26, Claude Code), "updates itself" (Sparkle), and a Homebrew line that stays hidden until the cask exists.
 6. **FAQ.** Why it's not on the Mac App Store (sandboxing would cripple the agents it runs), whether tmux is needed (no, it's bundled), what it reads (your local Claude Code sessions; nothing leaves your Mac) *(the last answer needs Johan's or the distribution session's confirmation before it ships)*.
 7. **Footer.** © Johan Lindahl (Keelyard is a personal project, so the site names no company; Johan, 2026-12-11), a link to Release notes, and the GitHub Releases RSS (`/releases.atom`) as a "get notified" route.

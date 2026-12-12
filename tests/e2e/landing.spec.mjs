@@ -27,7 +27,7 @@ test.describe("without JavaScript", () => {
 
   test("every section is in the page", async ({ page }) => {
     await page.goto("/");
-    for (const id of ["top", "product", "features", "next", "install", "faq"]) {
+    for (const id of ["top", "product", "features", "install", "faq"]) {
       await expect(page.locator(`#${id}`)).toBeVisible();
     }
   });
