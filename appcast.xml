@@ -3,6 +3,21 @@
     <channel>
         <title>Keelyard</title>
         <item>
+            <title>1.3.3</title>
+            <pubDate>Mon, 14 Dec 2026 09:29:14 +0100</pubDate>
+            <sparkle:version>1.3.3</sparkle:version>
+            <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.3.3
+
+- Click anywhere on a project or folder in the list to open or close it, not only on its small arrow. ⌘-click and ⇧-click still just select, so selecting several rows works as before.
+
+Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code or Codex installed.
+]]></description>
+            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.3.3/Keelyard-1.3.3.dmg" length="16908005" type="application/octet-stream" sparkle:edSignature="IS0BmXFOxgRjYgFMoW2Q3PH3bVj3ddrsSrM7kszbNMh0cDMsxvQGsdRtGOJMvZMdfMD86WkMVSiUYietnwnTBg=="/>
+        </item>
+        <item>
             <title>1.3.2</title>
             <pubDate>Sun, 13 Dec 2026 15:08:21 +0100</pubDate>
             <sparkle:version>1.3.2</sparkle:version>
@@ -35,26 +50,6 @@ Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Cod
 Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code or Codex installed.
 ]]></description>
             <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.3.1/Keelyard-1.3.1.dmg" length="16864383" type="application/octet-stream" sparkle:edSignature="FAz0tWkvsFvv1T/SGWvi/t8LsqbzvT4umxqWpRo1SEzZD0AhuwGtmDqklEL3u7TxgOMSxO0tBlSXNjGg8ij0DA=="/>
-        </item>
-        <item>
-            <title>1.3.0</title>
-            <pubDate>Sat, 12 Dec 2026 13:24:16 +0100</pubDate>
-            <sparkle:version>1.3.0</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.3.0
-
-- Keelyard now runs OpenAI Codex as well as Claude Code. Pick the agent when you start a session, or set a default one; each session shows which agent it runs.
-- Codex sessions are followed live while they run, including ones started outside Keelyard, and can be renamed, resumed, summarised and deleted like Claude Code sessions. Usage is shown for both agents.
-- New Settings ▸ Agents: add or remove Claude Code and Codex. Adding an agent sets up its hooks; removing one takes them out again. Keelyard opens it for you when no agent is added yet.
-- Quick sessions now sit in a Quick folder pinned at the top of each project, tinted purple.
-- A ticket session's preview links to its ticket.
-- New `keelyard agents add` and `keelyard agents remove` commands in the command-line tool.
-
-Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code or Codex installed.
-]]></description>
-            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.3.0/Keelyard-1.3.0.dmg" length="16837072" type="application/octet-stream" sparkle:edSignature="38/NwK1Thk0uwwBsAz7T680jVVEwcHuEmgdeROpq2vgNZQXiGpQboS6gsgzu9jQ7pIwHkuUZT0P+4BLdwMw7Cw=="/>
         </item>
     </channel>
 </rss>
