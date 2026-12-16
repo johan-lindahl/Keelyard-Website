@@ -3,6 +3,22 @@
     <channel>
         <title>Keelyard</title>
         <item>
+            <title>1.4.1</title>
+            <pubDate>Wed, 16 Dec 2026 12:04:54 +0100</pubDate>
+            <sparkle:version>1.4.1</sparkle:version>
+            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.4.1
+
+- Voice input now works in sessions. Version 1.3.4 was meant to make Claude Code's `/voice` work, but after a restart macOS still blocked the microphone without asking. This release fixes that.
+- Restart your Mac after updating. The first time a session uses the microphone, macOS asks whether "Keelyard Agents" may use it; allow it. If you already allowed it, there is nothing to do.
+
+Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code or Codex installed.
+]]></description>
+            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.4.1/Keelyard-1.4.1.dmg" length="17101372" type="application/octet-stream" sparkle:edSignature="GEK5PCS2lQPChMIkjTxPi6eiR4rxCjCmAYxv7ZZGQlQjk8ZnjZ/LciqL+N5dH1h3DhyxFjV1JssPZhBV/lV+BQ=="/>
+        </item>
+        <item>
             <title>1.4.0</title>
             <pubDate>Wed, 16 Dec 2026 10:07:56 +0100</pubDate>
             <sparkle:version>1.4.0</sparkle:version>
@@ -34,21 +50,6 @@ Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Cod
 Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code or Codex installed.
 ]]></description>
             <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.3.4/Keelyard-1.3.4.dmg" length="16908621" type="application/octet-stream" sparkle:edSignature="d8dIOsMqGJhCZdS3ETV1dRHjPVZQtYIsrwgVVIJEj+AfFypYDLFLT6odFIaQ2j6tU7NDhdTUIzdl/tt4SBpOBQ=="/>
-        </item>
-        <item>
-            <title>1.3.3</title>
-            <pubDate>Mon, 14 Dec 2026 09:29:14 +0100</pubDate>
-            <sparkle:version>1.3.3</sparkle:version>
-            <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.3.3
-
-- Click anywhere on a project or folder in the list to open or close it, not only on its small arrow. ⌘-click and ⇧-click still just select, so selecting several rows works as before.
-
-Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code or Codex installed.
-]]></description>
-            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.3.3/Keelyard-1.3.3.dmg" length="16908005" type="application/octet-stream" sparkle:edSignature="IS0BmXFOxgRjYgFMoW2Q3PH3bVj3ddrsSrM7kszbNMh0cDMsxvQGsdRtGOJMvZMdfMD86WkMVSiUYietnwnTBg=="/>
         </item>
     </channel>
 </rss>
