@@ -3,6 +3,23 @@
     <channel>
         <title>Keelyard</title>
         <item>
+            <title>1.4.0</title>
+            <pubDate>Wed, 16 Dec 2026 10:07:56 +0100</pubDate>
+            <sparkle:version>1.4.0</sparkle:version>
+            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.4.0
+
+- A ticket session can now show its ticket right above the terminal. Click the arrow at the right end of the session's bar to see the ticket's title, status and description; click it again to hide it. The status is read fresh from Jira, GitHub or Azure DevOps each time you open it.
+- The panel stays open or closed per session while Keelyard runs, so switching between sessions keeps it the way you left it.
+- Long session names in the Queues list stay on one line; hover over one to see it in full.
+
+Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code or Codex installed.
+]]></description>
+            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.4.0/Keelyard-1.4.0.dmg" length="17100984" type="application/octet-stream" sparkle:edSignature="GPiSy5XwErvAevi4CwGccabBCnLsVwJbE8qu+2mspZt8XbcYAuJlg5DmfyL6qPY3GI2uyuYMO40/CaBmWwQqCg=="/>
+        </item>
+        <item>
             <title>1.3.4</title>
             <pubDate>Tue, 15 Dec 2026 10:05:17 +0100</pubDate>
             <sparkle:version>1.3.4</sparkle:version>
@@ -32,22 +49,6 @@ Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Cod
 Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code or Codex installed.
 ]]></description>
             <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.3.3/Keelyard-1.3.3.dmg" length="16908005" type="application/octet-stream" sparkle:edSignature="IS0BmXFOxgRjYgFMoW2Q3PH3bVj3ddrsSrM7kszbNMh0cDMsxvQGsdRtGOJMvZMdfMD86WkMVSiUYietnwnTBg=="/>
-        </item>
-        <item>
-            <title>1.3.2</title>
-            <pubDate>Sun, 13 Dec 2026 15:08:21 +0100</pubDate>
-            <sparkle:version>1.3.2</sparkle:version>
-            <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Keelyard 1.3.2
-
-- Select several sessions and folders in the list with ⌘-click, ⇧-click or ⌘A, then delete, stop or move them all at once from the Session menu or by right-clicking. Keelyard asks once, leaves running sessions alone when deleting, and lists anything it couldn't do in a single alert.
-- Move to is greyed out, with the reason, when the selection spans more than one project.
-
-Requirements: a Mac with Apple silicon running macOS 26 or later, and Claude Code or Codex installed.
-]]></description>
-            <enclosure url="https://github.com/johan-lindahl/Keelyard-Website/releases/download/v1.3.2/Keelyard-1.3.2.dmg" length="16909375" type="application/octet-stream" sparkle:edSignature="jtd6kMzu52VrqVv/6/EZU3UToX6tONxUaj066X8zrqO6r/iWhJcW3KPO/BKLs0rxu7oTJ1PJOG5qxCxIUj8JDg=="/>
         </item>
     </channel>
 </rss>
